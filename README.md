@@ -14,14 +14,14 @@
 
 ## 📌 Overview
 
-This project contains an **Apache JMeter Test Plan** for testing endpoints of the **Fake Store API**.
+This project contains the **Apache JMeter Test Plan** for testing endpoints of the **Fake Store API**.
 It demonstrates how to perform:
 
-* ✅ GET requests
-* ✅ POST requests
-* ✅ PATCH requests
-* ✅ Response validation
-* ✅ API performance testing
+* ✅ GET requests.
+* ✅ POST requests.
+* ✅ PATCH requests.
+* ✅ Response validation.
+* ✅ API performance testing.
 
 ---
 
@@ -29,8 +29,8 @@ It demonstrates how to perform:
 
 ```text
 .
-├── FAKEAPI-Request.jmx      # JMeter test plan
-├── README.md               # Project documentation
+├── FAKEAPI-Request.jmx      # JMeter test plan.
+├── README.md               # Project documentation.
 ```
 
 ---
